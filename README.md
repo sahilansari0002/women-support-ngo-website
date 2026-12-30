@@ -1,3 +1,35 @@
+<a href="https://github.com/sahilansari0002/powerfinal"><img src="docs/readme-hero.svg" width="100%" alt="Women Support NGO — A comprehensive, multilingual website for a Women Support NGO with dual database integration and real-time features."></a>
+
+<p align="center">
+  <a href="#about">About</a> &nbsp; ✦ &nbsp;
+  <a href="#inside">Inside the project</a> &nbsp; ✦ &nbsp;
+  <a href="#setup">Local setup</a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/sahilansari0002/">LinkedIn ↗</a>
+</p>
+
+<a name="about"></a>
+
+## 01. About
+
+**Women Support NGO** — A comprehensive, multilingual website for a Women Support NGO with dual database integration and real-time features.
+
+Built and maintained by [Sahil Ali](https://github.com/sahilansari0002), Full Stack Java Developer (Java · Spring Boot · React.js · PostgreSQL), open to work in India, the UAE and remote.
+
+<a name="inside"></a>
+
+## 02. Inside the project
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Vite-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Vite"> <img src="https://img.shields.io/badge/React-0b100e?style=for-the-badge&logoColor=c6f24e" alt="React"> <img src="https://img.shields.io/badge/TypeScript-0b100e?style=for-the-badge&logoColor=c6f24e" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Convex-0b100e?style=for-the-badge&logoColor=c6f24e" alt="Convex">
+</p>
+
+- **Repository:** [powerfinal](https://github.com/sahilansari0002/powerfinal)
+- **Tech stack:** Vite, React, TypeScript, Tailwind CSS, Convex
+- **Live site:** not published from this repository
+
+<details>
+<summary><strong>Original project notes</strong></summary>
+
 # 🌸 Women Support NGO Website
 
 A comprehensive, multilingual website for a Women Support NGO with dual database integration (cloud + local) and real-time features.
@@ -215,3 +247,25 @@ VITE_CONVEX_URL=your-convex-url
 ---
 
 **🌟 The website is fully functional and ready to help women in need. The PHP backend is an optional enhancement for local data management.**
+
+</details>
+
+<a name="setup"></a>
+
+## 03. Run locally
+
+```sh
+git clone https://github.com/sahilansari0002/powerfinal.git
+cd powerfinal
+npm install
+npm run dev
+```
+
+
+<a href="https://www.linkedin.com/in/sahilansari0002/"><img src="docs/readme-connect.svg" width="100%" alt="Let's connect on LinkedIn"></a>
+
+<p align="center">
+  <a href="https://github.com/sahilansari0002">Sahil Ali on GitHub</a> &nbsp; ✦ &nbsp;
+  <a href="https://sahilportfolios.netlify.app/">Portfolio</a> &nbsp; ✦ &nbsp;
+  <a href="#about">Back to top ↑</a>
+</p>
